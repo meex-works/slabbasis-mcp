@@ -1,0 +1,437 @@
+{
+ "path": "/v1/floor",
+ "status": 200,
+ "headers": {},
+ "body": {
+  "as_of": 1798067643,
+  "category": "Pokémon",
+  "grader": "PSA",
+  "window_days": 30,
+  "eras": [
+   {
+    "id": "vintage",
+    "label": "Vintage",
+    "years": "1996–2003",
+    "sales": 637,
+    "psa10": {
+     "median": 366.95,
+     "n": 136
+    },
+    "psa9": {
+     "median": 77.67,
+     "n": 501
+    },
+    "sets": [
+     {
+      "set": "Pokemon Game",
+      "year": 1999,
+      "sales": 92,
+      "psa10": {
+       "median": 195.15,
+       "n": 11
+      },
+      "psa9": {
+       "median": 69.14,
+       "n": 81
+      }
+     },
+     {
+      "set": "Pokemon Fossil",
+      "year": 1997,
+      "sales": 51,
+      "psa10": {
+       "median": 198.61,
+       "n": 14
+      },
+      "psa9": {
+       "median": 63.8,
+       "n": 37
+      }
+     },
+     {
+      "set": "Pokemon Jungle",
+      "year": 1997,
+      "sales": 41,
+      "psa10": {
+       "median": 250,
+       "n": 14
+      },
+      "psa9": {
+       "median": 74.34,
+       "n": 27
+      }
+     },
+     {
+      "set": "Pokemon Rocket",
+      "year": 1997,
+      "sales": 40,
+      "psa10": {
+       "median": 320,
+       "n": 5
+      },
+      "psa9": {
+       "median": 88.16,
+       "n": 35
+      }
+     },
+     {
+      "set": "Pokemon Japanese Basic",
+      "year": 1996,
+      "sales": 28,
+      "psa10": {
+       "median": null,
+       "n": 3
+      },
+      "psa9": {
+       "median": 84.36,
+       "n": 25
+      }
+     },
+     {
+      "set": "Pokemon Japanese Expedition",
+      "year": 2001,
+      "sales": 25,
+      "psa10": {
+       "median": null,
+       "n": 3
+      },
+      "psa9": {
+       "median": 60.5,
+       "n": 22
+      }
+     }
+    ]
+   },
+   {
+    "id": "middle",
+    "label": "2004–2019",
+    "years": "2004–2019",
+    "sales": 1032,
+    "psa10": {
+     "median": 114.76,
+     "n": 477
+    },
+    "psa9": {
+     "median": 54.99,
+     "n": 555
+    },
+    "sets": [
+     {
+      "set": "Pokemon Sun & Moon Hidden Fates",
+      "year": 2019,
+      "sales": 135,
+      "psa10": {
+       "median": 97.89,
+       "n": 71
+      },
+      "psa9": {
+       "median": 26.27,
+       "n": 64
+      }
+     },
+     {
+      "set": "Pokemon XY Evolutions",
+      "year": 2016,
+      "sales": 84,
+      "psa10": {
+       "median": 208.75,
+       "n": 17
+      },
+      "psa9": {
+       "median": 47.12,
+       "n": 67
+      }
+     },
+     {
+      "set": "Pokemon Sun & Moon Cosmic Eclipse",
+      "year": 2019,
+      "sales": 48,
+      "psa10": {
+       "median": 225.89,
+       "n": 15
+      },
+      "psa9": {
+       "median": 62.61,
+       "n": 33
+      }
+     },
+     {
+      "set": "Pokemon Japanese Sun & Moon Tag Team GX All Stars",
+      "year": 2019,
+      "sales": 36,
+      "psa10": {
+       "median": 63.57,
+       "n": 28
+      },
+      "psa9": {
+       "median": 37.5,
+       "n": 8
+      }
+     },
+     {
+      "set": "Pokemon Sun & Moon Unbroken Bonds",
+      "year": 2019,
+      "sales": 34,
+      "psa10": {
+       "median": 182.14,
+       "n": 15
+      },
+      "psa9": {
+       "median": 61.42,
+       "n": 19
+      }
+     },
+     {
+      "set": "Pokemon SM Black Star Promo",
+      "year": 2017,
+      "sales": 34,
+      "psa10": {
+       "median": 112,
+       "n": 9
+      },
+      "psa9": {
+       "median": 87.77,
+       "n": 25
+      }
+     }
+    ]
+   },
+   {
+    "id": "modern",
+    "label": "Modern",
+    "years": "2020 on",
+    "sales": 7833,
+    "psa10": {
+     "median": 46.76,
+     "n": 4607
+    },
+    "psa9": {
+     "median": 21.91,
+     "n": 3226
+    },
+    "sets": [
+     {
+      "set": "Pokemon Japanese M2a-Mega Dream EX",
+      "year": 2025,
+      "sales": 453,
+      "psa10": {
+       "median": 27.89,
+       "n": 335
+      },
+      "psa9": {
+       "median": 20.06,
+       "n": 118
+      }
+     },
+     {
+      "set": "Pokemon Asc EN-Ascended Heroes",
+      "year": 2026,
+      "sales": 328,
+      "psa10": {
+       "median": 44.61,
+       "n": 181
+      },
+      "psa9": {
+       "median": 20,
+       "n": 147
+      }
+     },
+     {
+      "set": "Pokemon Meg EN-Mega Evolution",
+      "year": 2025,
+      "sales": 253,
+      "psa10": {
+       "median": 49.16,
+       "n": 119
+      },
+      "psa9": {
+       "median": 19.79,
+       "n": 134
+      }
+     },
+     {
+      "set": "Pokemon Japanese M2-Inferno X",
+      "year": 2025,
+      "sales": 220,
+      "psa10": {
+       "median": 25.16,
+       "n": 172
+      },
+      "psa9": {
+       "median": 17.14,
+       "n": 48
+      }
+     },
+     {
+      "set": "Pokemon Japanese M3-Nullifying Zero",
+      "year": 2026,
+      "sales": 218,
+      "psa10": {
+       "median": 23.74,
+       "n": 188
+      },
+      "psa9": {
+       "median": 15.62,
+       "n": 30
+      }
+     },
+     {
+      "set": "Pokemon Pre EN-Prismatic Evolutions",
+      "year": 2025,
+      "sales": 214,
+      "psa10": {
+       "median": 66.08,
+       "n": 89
+      },
+      "psa9": {
+       "median": 22.23,
+       "n": 125
+      }
+     }
+    ]
+   }
+  ],
+  "premium": {
+   "latest": {
+    "week_end": "2026-12-22",
+    "pairs": 12,
+    "all": 2.9403,
+    "modern": 2.6923,
+    "older": 4.396
+   },
+   "weeks": [
+    {
+     "week_end": "2026-12-22",
+     "pairs": 12,
+     "all": 2.9403,
+     "modern": 2.6923,
+     "older": 4.396
+    },
+    {
+     "week_end": "2026-12-15",
+     "pairs": 20,
+     "all": 2.9329,
+     "modern": 2.8029,
+     "older": 3.7394
+    },
+    {
+     "week_end": "2026-12-08",
+     "pairs": 251,
+     "all": 2.5034,
+     "modern": 2.5042,
+     "older": 2.3978
+    },
+    {
+     "week_end": "2026-12-01",
+     "pairs": 286,
+     "all": 2.5138,
+     "modern": 2.4676,
+     "older": 3.2841
+    },
+    {
+     "week_end": "2026-11-24",
+     "pairs": 261,
+     "all": 2.6193,
+     "modern": 2.6192,
+     "older": 2.8807
+    },
+    {
+     "week_end": "2026-11-17",
+     "pairs": 241,
+     "all": 2.7696,
+     "modern": 2.6778,
+     "older": 3.2139
+    },
+    {
+     "week_end": "2026-11-10",
+     "pairs": 465,
+     "all": 2.7859,
+     "modern": 2.7073,
+     "older": 3.67
+    },
+    {
+     "week_end": "2026-11-03",
+     "pairs": 434,
+     "all": 2.6425,
+     "modern": 2.5426,
+     "older": 3.6789
+    }
+   ],
+   "means": "Median PSA 10 price divided by PSA 9 price, across cards that sold in both grades in the same week (7 days ending Tuesday). older = before 2020."
+  },
+  "banned": {
+   "format": "Expanded",
+   "source": "https://www.pokemon.com/us/play-pokemon/about/pokemon-tcg-banned-card-list",
+   "read": "2026-11-12",
+   "window": "all sales we have recorded",
+   "printings": [
+    {
+     "name": "Jessie & James",
+     "set": "Hidden Fates",
+     "number": "68",
+     "year": 2019,
+     "sales": 37,
+     "psa10": {
+      "median": 166.8,
+      "n": 24
+     },
+     "psa9": {
+      "median": 70,
+      "n": 13
+     }
+    },
+    {
+     "name": "Medicham V",
+     "set": "Evolving Skies",
+     "number": "186",
+     "year": 2021,
+     "sales": 12,
+     "psa10": {
+      "median": 69.95,
+      "n": 7
+     },
+     "psa9": {
+      "median": 24.14,
+      "n": 5
+     }
+    },
+    {
+     "name": "Jessie & James",
+     "set": "Hidden Fates",
+     "number": "58",
+     "year": 2019,
+     "sales": 3,
+     "psa10": {
+      "median": null,
+      "n": 0
+     },
+     "psa9": {
+      "median": 21.61,
+      "n": 3
+     }
+    },
+    {
+     "name": "Flapple",
+     "set": "Rebel Clash",
+     "number": "22",
+     "year": 2020,
+     "sales": 2,
+     "psa10": {
+      "median": null,
+      "n": 0
+     },
+     "psa9": {
+      "median": 23.1,
+      "n": 2
+     }
+    }
+   ]
+  },
+  "notes": [
+   "Realised sales only (Courtyard and Collector Crypt), in USD. Courtyard buybacks and asking prices are left out.",
+   "Era and set medians cover the last 30 days; a median of fewer than 5 sales is null.",
+   "Era medians mix every card in the era; they describe what sold, not what any one card is worth."
+  ]
+ },
+ "captured": "2026-12-23 from https://slabbasis.xyz (real responses; subject examples and floor sets trimmed)"
+}

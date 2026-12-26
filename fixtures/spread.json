@@ -1,0 +1,76 @@
+{
+ "path": "/v1/spread/2024%7C4%7CPSA%7C10%7Ccharizard-v",
+ "status": 200,
+ "headers": {
+  "x-slabbasis-free-remaining": "231"
+ },
+ "body": {
+  "card": {
+   "id": "2024|4|PSA|10|charizard-v",
+   "year": 2024,
+   "card_num": "4",
+   "name": "Charizard V",
+   "set_name": "Pokemon Simplified Chinese Cs5a C-Gallant Galaxy: Charm",
+   "grader": "PSA",
+   "grade": 10,
+   "category": "Pokemon",
+   "updated_at": 1796818787,
+   "subject": "charizard",
+   "form": "V",
+   "stem": "2024|4|PSA|10",
+   "image": null,
+   "parallel": null,
+   "language": null
+  },
+  "observations": 194,
+  "match": "exact",
+  "candidates": [],
+  "collector_crypt": {
+   "last_sale": null,
+   "last_ask": null
+  },
+  "courtyard": {
+   "last_sale": {
+    "venue": "courtyard",
+    "chain": "polygon",
+    "kind": "sale",
+    "usd": 50.06,
+    "ref_usd": null,
+    "observed_at": 1795799867,
+    "variant": "",
+    "variant_src": "inferred"
+   },
+   "last_ask": null
+  },
+  "by_venue": {
+   "courtyard": {
+    "last_sale": {
+     "venue": "courtyard",
+     "chain": "polygon",
+     "kind": "sale",
+     "usd": 50.06,
+     "ref_usd": null,
+     "observed_at": 1795799867,
+     "variant": "",
+     "variant_src": "inferred"
+    },
+    "last_ask": null
+   }
+  },
+  "basis": null,
+  "basis_note": "Not quoted: this card has no realised sale on BOTH Courtyard and Collector Crypt yet. A basis is one realised sale divided by another. See `bases` for any other pair of venues, and cross_venue for an ask against a sale.",
+  "bases": [],
+  "variants": {
+   "by_variant": [
+    {
+     "variant": "base",
+     "n": 7,
+     "median_usd": 52.5
+    }
+   ],
+   "mixed": false
+  },
+  "cross_venue": null
+ },
+ "captured": "2026-12-23 from https://slabbasis.xyz (real responses; subject examples and floor sets trimmed)"
+}

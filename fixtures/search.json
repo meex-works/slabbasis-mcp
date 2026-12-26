@@ -1,0 +1,194 @@
+{
+ "path": "/v1/graded?q=charizard&number=4&limit=5",
+ "status": 200,
+ "headers": {
+  "x-slabbasis-free-remaining": "237"
+ },
+ "body": {
+  "query": "charizard",
+  "number": "4",
+  "count": 5,
+  "cards": [
+   {
+    "id": "2024|4|PSA|10|charizard-v",
+    "name": "Charizard V",
+    "year": 2024,
+    "card_num": "4",
+    "set_name": "Pokemon Simplified Chinese Cs5a C-Gallant Galaxy: Charm",
+    "grader": "PSA",
+    "grade": 10,
+    "category": "Pokemon",
+    "image": "https://nft2-cdn.alchemy.com/matic-mainnet/2b58908596bea8de31b96090de3437eb_a99a475e",
+    "parallel": null,
+    "language": null,
+    "n": 7,
+    "median_usd": 52.5,
+    "basis": "sold",
+    "sold": {
+     "n": 7,
+     "median_usd": 52.5
+    },
+    "asked": {
+     "n": 0,
+     "median_usd": null
+    },
+    "buyback": {
+     "n": 187,
+     "median_usd": 59.22
+    },
+    "venues": 1,
+    "latest_sale": {
+     "usd": 50.06,
+     "at": 1795799867
+    },
+    "latest_ask": null
+   },
+   {
+    "id": "2021|4|PSA|10|charizard",
+    "name": "Charizard-Holo",
+    "year": 2021,
+    "card_num": "4",
+    "set_name": "Pokemon Celebrations Classic Collection",
+    "grader": "PSA",
+    "grade": 10,
+    "category": "Pokemon",
+    "image": "https://i2c.seadn.io/solana/CcKXVSgPyQmJYGtdCkNM4Ff17kAsGADwAFwqLWm67EbS/b7ca0ac0f1b2cac45830a425addfb0/d6b7ca0ac0f1b2cac45830a425addfb0.jpeg",
+    "parallel": "Holo",
+    "language": "English",
+    "n": 64,
+    "median_usd": 421,
+    "basis": "sold",
+    "sold": {
+     "n": 51,
+     "median_usd": 421
+    },
+    "asked": {
+     "n": 13,
+     "median_usd": 650
+    },
+    "buyback": {
+     "n": 62,
+     "median_usd": 404.66499999999996
+    },
+    "venues": 2,
+    "latest_sale": {
+     "usd": 294.03,
+     "at": 1796799828
+    },
+    "latest_ask": {
+     "usd": 640,
+     "at": 1796423422
+    }
+   },
+   {
+    "id": "2021|4|PSA|9|charizard",
+    "name": "Charizard-Holo",
+    "year": 2021,
+    "card_num": "4",
+    "set_name": "Pokemon Celebrations Classic Collection",
+    "grader": "PSA",
+    "grade": 9,
+    "category": "Pokemon",
+    "image": "https://nft2-cdn.alchemy.com/matic-mainnet/d2b30ba639282cac70be34a9c86a6fa3_30770e41",
+    "parallel": "Holo",
+    "language": "English",
+    "n": 37,
+    "median_usd": 155.89999999999998,
+    "basis": "sold",
+    "sold": {
+     "n": 28,
+     "median_usd": 155.89999999999998
+    },
+    "asked": {
+     "n": 9,
+     "median_usd": 524
+    },
+    "buyback": {
+     "n": 46,
+     "median_usd": 150.25
+    },
+    "venues": 2,
+    "latest_sale": {
+     "usd": 137.32,
+     "at": 1795521109
+    },
+    "latest_ask": null
+   },
+   {
+    "id": "2021|4|CGC|10|charizard",
+    "name": "Charizard-Holo",
+    "year": 2021,
+    "card_num": "4",
+    "set_name": "Celebrations - Classic Collection - English",
+    "grader": "CGC",
+    "grade": 10,
+    "category": "Pokemon",
+    "image": "https://nft2-cdn.alchemy.com/matic-mainnet/b46d16d48d94a4160a323a8746653453_69b0cc56",
+    "parallel": "Holo",
+    "language": "Japanese",
+    "n": 32,
+    "median_usd": 20.74,
+    "basis": "sold",
+    "sold": {
+     "n": 10,
+     "median_usd": 20.74
+    },
+    "asked": {
+     "n": 22,
+     "median_usd": 298.175
+    },
+    "buyback": {
+     "n": 14,
+     "median_usd": 20.87
+    },
+    "venues": 2,
+    "latest_sale": {
+     "usd": 14.6,
+     "at": 1796250053
+    },
+    "latest_ask": {
+     "usd": 297.75,
+     "at": 1798007371
+    }
+   },
+   {
+    "id": "2000|4|PSA|8|dark-charizard",
+    "name": "Dark Charizard-Holo",
+    "year": 2000,
+    "card_num": "4",
+    "set_name": "Pokemon Rocket",
+    "grader": "PSA",
+    "grade": 8,
+    "category": "Pokemon",
+    "image": "https://i2c.seadn.io/solana/HDrJwccBKp1CNXE4VYZXTmPRQYtzPqDoXnvejddRsnv5/b5dbd3359c838b07c006cb51aa7c8e/5fb5dbd3359c838b07c006cb51aa7c8e.jpeg",
+    "parallel": "1st Edition",
+    "language": "English",
+    "n": 35,
+    "median_usd": 1210,
+    "basis": "sold",
+    "sold": {
+     "n": 9,
+     "median_usd": 1210
+    },
+    "asked": {
+     "n": 26,
+     "median_usd": 1320
+    },
+    "buyback": {
+     "n": 7,
+     "median_usd": 429.94
+    },
+    "venues": 2,
+    "latest_sale": {
+     "usd": 1488,
+     "at": 1793740405
+    },
+    "latest_ask": {
+     "usd": 670,
+     "at": 1792988217
+    }
+   }
+  ]
+ },
+ "captured": "2026-12-23 from https://slabbasis.xyz (real responses; subject examples and floor sets trimmed)"
+}

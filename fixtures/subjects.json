@@ -1,0 +1,26 @@
+{
+ "path": "/v1/subjects?search=umbreon&limit=5",
+ "status": 200,
+ "headers": {
+  "x-slabbasis-free-remaining": "234"
+ },
+ "body": {
+  "query": "umbreon",
+  "both_venues_only": false,
+  "count": 1,
+  "subjects": [
+   {
+    "subject": "umbreon",
+    "cards": 521,
+    "forms": 6,
+    "sets": 168,
+    "first_year": 2000,
+    "last_year": 2026,
+    "venues": 3,
+    "sales": 2650,
+    "asks": 1745
+   }
+  ]
+ },
+ "captured": "2026-12-23 from https://slabbasis.xyz (real responses; subject examples and floor sets trimmed)"
+}

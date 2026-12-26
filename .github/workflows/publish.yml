@@ -1,0 +1,46 @@
+# Publishes slabbasis-mcp to npm with npm's trusted publishing: no npm token is stored anywhere. npm checks that the
+# run comes from this repo and this file, and attaches a provenance statement, so anyone can verify which commit and
+# which workflow built the package (`npm audit signatures`, or the "Provenance" box on npmjs.com/package/slabbasis-mcp).
+#
+# Release: bump package.json's version (and server.json's two), commit, then push a tag `v<version>` (e.g. v1.0.2).
+# Run it by hand (Actions → publish → Run workflow) for a dry run: everything except the publish itself.
+name: publish
+
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+  id-token: write   # the OIDC token npm's trusted publishing checks
+
+concurrency:
+  group: publish
+  cancel-in-progress: false
+
+jobs:
+  npm:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1   # v7.0.1
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+          registry-url: https://registry.npmjs.org
+      - name: npm 11.5.1 or later (trusted publishing needs it)
+        run: npm install -g npm@^11.5.1 && npm --version
+      - name: install exactly what the shrinkwrap says
+        run: npm ci
+      - name: the offline test suite
+        run: npm test
+      - name: the tag matches the version, in package.json and server.json
+        if: github.event_name == 'push'
+        run: |
+          want="$(node -p 'require("./package.json").version')"
+          test "${GITHUB_REF_NAME}" = "v${want}" || { echo "tag ${GITHUB_REF_NAME} is not v${want}"; exit 1; }
+          node -e 'const s=require("./server.json"),v=require("./package.json").version; if (s.version!==v || s.packages[0].version!==v) { console.error("server.json is not " + v); process.exit(1); }'
+      - name: publish (a tag) or dry run (by hand)
+        run: |
+          if [ "${{ github.event_name }}" = "push" ]; then npm publish --provenance --access public
+          else npm pack --dry-run; fi   # publish --dry-run refuses a version already on npm; pack checks the same contents

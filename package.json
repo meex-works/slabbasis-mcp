@@ -1,0 +1,51 @@
+{
+  "name": "slabbasis-mcp",
+  "version": "1.0.1",
+  "mcpName": "xyz.slabbasis/mcp",
+  "description": "slabbasis as MCP tools: realised sales, asks and buybacks for graded trading cards (PSA, CGC, BGS, SGC, TAG) on Collector Crypt, Courtyard and Phygitals",
+  "main": "index.js",
+  "keywords": [
+    "mcp",
+    "graded-cards",
+    "psa",
+    "pokemon",
+    "trading-cards",
+    "card-prices",
+    "comps",
+    "collector-crypt",
+    "courtyard",
+    "slabbasis"
+  ],
+  "author": "SHYGUY LLC",
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "zod": "4.6.7"
+  },
+  "bin": {
+    "slabbasis-mcp": "index.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "homepage": "https://slabbasis.xyz/docs/ai",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/meex-works/slabbasis-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/meex-works/slabbasis-mcp/issues"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "test": "node test-offline.mjs",
+    "test:live": "node test.mjs"
+  },
+  "files": [
+    "index.js",
+    "README.md",
+    "LICENSE",
+    "npm-shrinkwrap.json"
+  ]
+}

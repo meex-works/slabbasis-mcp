@@ -1,0 +1,431 @@
+{
+ "path": "/v1/subject/umbreon",
+ "status": 200,
+ "headers": {
+  "x-slabbasis-free-remaining": "233"
+ },
+ "body": {
+  "subject": "umbreon",
+  "forms": 6,
+  "cards": 10526,
+  "by_form": [
+   {
+    "form": null,
+    "cards": 249,
+    "median_sale": 51.36,
+    "both_venues": 55,
+    "examples": [
+     {
+      "id": "2026|77|CGC|10|umbreon",
+      "year": 2026,
+      "card_num": "77",
+      "name": "Umbreon",
+      "set_name": "30th Celebration - M6a",
+      "grader": "CGC",
+      "grade": 10,
+      "venues": [
+       "courtyard"
+      ],
+      "last_sale": {
+       "venue": "courtyard",
+       "usd": 8.62,
+       "at": 1795642279
+      },
+      "last_ask": null,
+      "ask_over_sale": null
+     },
+     {
+      "id": "2026|77|CGC|10.5|umbreon",
+      "year": 2026,
+      "card_num": "77",
+      "name": "Umbreon",
+      "set_name": "30th Celebration - M6a",
+      "grader": "CGC",
+      "grade": 10.5,
+      "venues": [
+       "courtyard"
+      ],
+      "last_sale": {
+       "venue": "courtyard",
+       "usd": 15,
+       "at": 1794941468
+      },
+      "last_ask": null,
+      "ask_over_sale": null
+     },
+     {
+      "id": "2025|9|PSA|8|umbreon",
+      "year": 2025,
+      "card_num": "9",
+      "name": "Umbreon",
+      "set_name": "Pokemon M24 EN-Mcdonald's Collection",
+      "grader": "PSA",
+      "grade": 8,
+      "venues": [
+       "collector_crypt",
+       "courtyard"
+      ],
+      "last_sale": {
+       "venue": "collector_crypt",
+       "usd": 15.76,
+       "at": 1797467714
+      },
+      "last_ask": {
+       "venue": "collector_crypt",
+       "usd": 16.08,
+       "at": 1797987519
+      },
+      "ask_over_sale": 1.02
+     }
+    ]
+   },
+   {
+    "form": "EX",
+    "cards": 91,
+    "median_sale": 34.68,
+    "both_venues": 34,
+    "examples": [
+     {
+      "id": "2026|92|CGC|10|umbreon-ex",
+      "year": 2026,
+      "card_num": "92",
+      "name": "Umbreon ex - Holo",
+      "set_name": "30th Celebration - 30C EN",
+      "grader": "CGC",
+      "grade": 10,
+      "venues": [
+       "courtyard"
+      ],
+      "last_sale": {
+       "venue": "courtyard",
+       "usd": 14.97,
+       "at": 1796099190
+      },
+      "last_ask": null,
+      "ask_over_sale": null
+     },
+     {
+      "id": "2026|44|CGC|9|umbreon-ex",
+      "year": 2026,
+      "card_num": "44",
+      "name": "Umbreon ex",
+      "set_name": "30th Celebration Premium Deck Set - Mf",
+      "grader": "CGC",
+      "grade": 9,
+      "venues": [
+       "courtyard"
+      ],
+      "last_sale": {
+       "venue": "courtyard",
+       "usd": 40.59,
+       "at": 1794029058
+      },
+      "last_ask": null,
+      "ask_over_sale": null
+     },
+     {
+      "id": "2026|239|CGC|10.5|umbreon-ex",
+      "year": 2026,
+      "card_num": "239",
+      "name": "Umbreon Ex",
+      "set_name": null,
+      "grader": "CGC",
+      "grade": 10.5,
+      "venues": [
+       "phygitals"
+      ],
+      "last_sale": {
+       "venue": "phygitals",
+       "usd": 260.1,
+       "at": 1792985780
+      },
+      "last_ask": null,
+      "ask_over_sale": null
+     }
+    ]
+   },
+   {
+    "form": "V",
+    "cards": 66,
+    "median_sale": 32.3,
+    "both_venues": 28,
+    "examples": [
+     {
+      "id": "2025|0613|CGC|10|13-umbreon",
+      "year": 2025,
+      "card_num": "0613",
+      "name": "13 Umbreon V",
+      "set_name": "Gem Pack Volume 2 - CBB2C - Simplified Chinese",
+      "grader": "CGC",
+      "grade": 10,
+      "venues": [
+       "collector_crypt"
+      ],
+      "last_sale": null,
+      "last_ask": {
+       "venue": "collector_crypt",
+       "usd": 20,
+       "at": 1797823036
+      },
+      "ask_over_sale": null
+     },
+     {
+      "id": "2025|0613|CGC|10|umbreon-v",
+      "year": 2025,
+      "card_num": "0613",
+      "name": "Umbreon V",
+      "set_name": "Gem Pack Volume 2 - CBB2C - Simplified Chinese",
+      "grader": "CGC",
+      "grade": 10,
+      "venues": [
+       "collector_crypt",
+       "courtyard"
+      ],
+      "last_sale": {
+       "venue": "collector_crypt",
+       "usd": 12.87,
+       "at": 1796385949
+      },
+      "last_ask": null,
+      "ask_over_sale": null
+     },
+     {
+      "id": "2025|0613|CGC|10.5|13-umbreon",
+      "year": 2025,
+      "card_num": "0613",
+      "name": "13 Umbreon V",
+      "set_name": "Gem Pack Volume 2 - CBB2C - Simplified Chinese",
+      "grader": "CGC",
+      "grade": 10.5,
+      "venues": [
+       "collector_crypt"
+      ],
+      "last_sale": null,
+      "last_ask": {
+       "venue": "collector_crypt",
+       "usd": 39.8,
+       "at": 1796300108
+      },
+      "ask_over_sale": null
+     }
+    ]
+   },
+   {
+    "form": "GX",
+    "cards": 62,
+    "median_sale": 90.71,
+    "both_venues": 13,
+    "examples": [
+     {
+      "id": "2023|44|PSA|8|umbreon-darkrai",
+      "year": 2023,
+      "card_num": "44",
+      "name": "Umbreon & Darkrai GX",
+      "set_name": "Pokemon Simplified Chinese Csm2c C-Shining Synergy: Summon",
+      "grader": "PSA",
+      "grade": 8,
+      "venues": [
+       "collector_crypt"
+      ],
+      "last_sale": {
+       "venue": "collector_crypt",
+       "usd": 30,
+       "at": 1797716492
+      },
+      "last_ask": {
+       "venue": "collector_crypt",
+       "usd": 30,
+       "at": 1796150589
+      },
+      "ask_over_sale": 1
+     },
+     {
+      "id": "2023|4|PSA|10|umbreon-gx",
+      "year": 2023,
+      "card_num": "4",
+      "name": "Umbreon GX",
+      "set_name": "Pokémon Simplified Csmy C-Eevee GX Set Gift Box",
+      "grader": "PSA",
+      "grade": 10,
+      "venues": [
+       "courtyard"
+      ],
+      "last_sale": {
+       "venue": "courtyard",
+       "usd": 134.87,
+       "at": 1796248172
+      },
+      "last_ask": null,
+      "ask_over_sale": null
+     },
+     {
+      "id": "2023|158|PSA|10|umbreon-darkrai",
+      "year": 2023,
+      "card_num": "158",
+      "name": "Umbreon & Darkrai GX",
+      "set_name": "Pokémon Simplified Csm2c C-Shining Synergy: Summon",
+      "grader": "PSA",
+      "grade": 10,
+      "venues": [
+       "courtyard"
+      ],
+      "last_sale": null,
+      "last_ask": null,
+      "ask_over_sale": null
+     }
+    ]
+   },
+   {
+    "form": "VMAX",
+    "cards": 52,
+    "median_sale": 62.94,
+    "both_venues": 26,
+    "examples": [
+     {
+      "id": "2025|0614|CGC|9|umbreon-vmax",
+      "year": 2025,
+      "card_num": "0614",
+      "name": "Umbreon VMAX",
+      "set_name": "Gem Pack Volume 2 - CBB2C - Simplified Chinese",
+      "grader": "CGC",
+      "grade": 9,
+      "venues": [
+       "collector_crypt"
+      ],
+      "last_sale": {
+       "venue": "collector_crypt",
+       "usd": 500,
+       "at": 1794843536
+      },
+      "last_ask": null,
+      "ask_over_sale": null
+     },
+     {
+      "id": "2025|0614|CGC|9|14-umbreon",
+      "year": 2025,
+      "card_num": "0614",
+      "name": "14 Umbreon VMAX",
+      "set_name": "Gem Pack Volume 2 - CBB2C - Simplified Chinese",
+      "grader": "CGC",
+      "grade": 9,
+      "venues": [
+       "collector_crypt"
+      ],
+      "last_sale": null,
+      "last_ask": {
+       "venue": "collector_crypt",
+       "usd": 13,
+       "at": 1794830228
+      },
+      "ask_over_sale": null
+     },
+     {
+      "id": "2025|14|CGC|10|umbreon-vmax",
+      "year": 2025,
+      "card_num": "14",
+      "name": "Umbreon VMAX",
+      "set_name": null,
+      "grader": "CGC",
+      "grade": 10,
+      "venues": [
+       "phygitals"
+      ],
+      "last_sale": {
+       "venue": "phygitals",
+       "usd": 23.46,
+       "at": 1793751025
+      },
+      "last_ask": null,
+      "ask_over_sale": null
+     }
+    ]
+   },
+   {
+    "form": "TAG TEAM",
+    "cards": 1,
+    "median_sale": 364.14,
+    "both_venues": 1,
+    "examples": [
+     {
+      "id": "2019|215|PSA|10|umbreon-darkrai",
+      "year": 2019,
+      "card_num": "215",
+      "name": "Full Art/Umbreon & Darkrai GX-Hyper",
+      "set_name": "Pokemon Japanese Sun & Moon Tag Team GX All Stars",
+      "grader": "PSA",
+      "grade": 10,
+      "venues": [
+       "collector_crypt",
+       "courtyard"
+      ],
+      "last_sale": {
+       "venue": "collector_crypt",
+       "usd": 364.14,
+       "at": 1791570227
+      },
+      "last_ask": {
+       "venue": "collector_crypt",
+       "usd": 415,
+       "at": 1791517191
+      },
+      "ask_over_sale": 1.14
+     }
+    ]
+   }
+  ],
+  "sets": 169,
+  "by_set": [
+   {
+    "set_name": "High Class Pack: Terastal Fest ex - sv8a - Japanese",
+    "cards": 2163
+   },
+   {
+    "set_name": "Pokemon Pre EN-Prismatic Evolutions",
+    "cards": 975
+   },
+   {
+    "set_name": "Eevee Heroes - S6a - Japanese",
+    "cards": 628
+   },
+   {
+    "set_name": "VMAX Climax - S8b - Japanese",
+    "cards": 581
+   },
+   {
+    "set_name": "Pokemon Japanese Sv8a-Terastal Fest EX",
+    "cards": 456
+   },
+   {
+    "set_name": "Prismatic Evolutions - PRE EN",
+    "cards": 447
+   },
+   {
+    "set_name": "Pokemon Japanese Sword & Shield Vmax Climax",
+    "cards": 357
+   },
+   {
+    "set_name": "Gem Pack Volume 2 - CBB2C - Simplified",
+    "cards": 326
+   },
+   {
+    "set_name": "Pokemon Sword & Shield Evolving Skies",
+    "cards": 298
+   },
+   {
+    "set_name": "Pokemon Japanese Sword & Shield Eevee Heroes",
+    "cards": 280
+   },
+   {
+    "set_name": "Pokemon Celebrations Classic Collection",
+    "cards": 269
+   },
+   {
+    "set_name": "Pokemon Swsh Black Star Promo",
+    "cards": 239
+   }
+  ],
+  "note": "Grouped by form. A VMAX is not the base card — these are never averaged together.",
+  "sets_note": "Set names are as each venue reports them and are not canonicalised — the same set may appear under several spellings. Card identity does not depend on them."
+ },
+ "captured": "2026-12-23 from https://slabbasis.xyz (real responses; subject examples and floor sets trimmed)"
+}

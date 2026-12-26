@@ -1,0 +1,10 @@
+{
+ "path": "/v1/graded?q=charizard",
+ "status": 401,
+ "headers": {},
+ "body": {
+  "error": "no_key",
+  "message": "Send 'Authorization: Bearer <key>'. Get one from POST /v1/register."
+ },
+ "captured": "2026-12-23 from https://slabbasis.xyz (real responses; subject examples and floor sets trimmed)"
+}

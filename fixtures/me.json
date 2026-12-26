@@ -1,0 +1,13 @@
+{
+ "path": "/v1/me",
+ "status": 200,
+ "headers": {},
+ "body": {
+  "plan": "free",
+  "credits": 5000,
+  "free_calls_remaining": 228,
+  "period": "2026-12",
+  "topups": []
+ },
+ "captured": "2026-12-23 from https://slabbasis.xyz (real responses; subject examples and floor sets trimmed)"
+}

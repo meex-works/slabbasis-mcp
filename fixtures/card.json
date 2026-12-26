@@ -1,0 +1,725 @@
+{
+ "path": "/v1/graded/2024%7C4%7CPSA%7C10%7Ccharizard-v",
+ "status": 200,
+ "headers": {
+  "x-slabbasis-free-remaining": "236"
+ },
+ "body": {
+  "card": {
+   "id": "2024|4|PSA|10|charizard-v",
+   "year": 2024,
+   "card_num": "4",
+   "name": "Charizard V",
+   "set_name": "Pokemon Simplified Chinese Cs5a C-Gallant Galaxy: Charm",
+   "grader": "PSA",
+   "grade": 10,
+   "category": "Pokemon",
+   "parallel": null,
+   "language": null,
+   "image": "https://nft2-cdn.alchemy.com/matic-mainnet/2b58908596bea8de31b96090de3437eb_a99a475e",
+   "grade_name": "PSA 10"
+  },
+  "n": 7,
+  "median_usd": 52.5,
+  "variants": {
+   "by_variant": [
+    {
+     "variant": "base",
+     "n": 7,
+     "median_usd": 52.5
+    }
+   ],
+   "mixed": false,
+   "note": "Every sale with a known printing is the same printing."
+  },
+  "basis": "sold",
+  "sold": {
+   "n": 7,
+   "median_usd": 52.5
+  },
+  "asked": {
+   "n": 0,
+   "median_usd": null
+  },
+  "buyback": {
+   "n": 187,
+   "median_usd": 59.22
+  },
+  "means": "Median of what copies of this card at this grade actually sold for, on every venue we read. A cert is one copy; this is the population.",
+  "latest_sale": {
+   "usd": 50.06,
+   "at": 1795799867
+  },
+  "latest_ask": null,
+  "seen_on": [
+   "polygon"
+  ],
+  "seen_at_venues": [
+   "courtyard"
+  ],
+  "copies": 54,
+  "history": [
+   {
+    "venue": "courtyard",
+    "chain": "polygon",
+    "kind": "buyback",
+    "usd": 56.62,
+    "reference_usd": null,
+    "at": 1796146988,
+    "cert": null,
+    "image": null,
+    "title": null
+   },
+   {
+    "venue": "courtyard",
+    "chain": "polygon",
+    "kind": "buyback",
+    "usd": 52.45,
+    "reference_usd": null,
+    "at": 1795985701,
+    "cert": null,
+    "image": null,
+    "title": null
+   },
+   {
+    "venue": "courtyard",
+    "chain": "polygon",
+    "kind": "sale",
+    "usd": 50.06,
+    "reference_usd": null,
+    "at": 1795799867,
+    "cert": null,
+    "image": "https://nft2-cdn.alchemy.com/matic-mainnet/2b58908596bea8de31b96090de3437eb_a99a475e",
+    "title": "2024 Pokémon Simplified Cs5a C-Gallant Galaxy: Charm #004 Charizard V - Holo (PSA 10 GEM MINT)"
+   },
+   {
+    "venue": "courtyard",
+    "chain": "polygon",
+    "kind": "sale",
+    "usd": 43.08,
+    "reference_usd": null,
+    "at": 1795652637,
+    "cert": null,
+    "image": "https://nft2-cdn.alchemy.com/matic-mainnet/72deba248aedd34facf04e2ceeede398_d5101b91",
+    "title": "2024 Pokémon Simplified Cs5a C-Gallant Galaxy: Charm #004 Charizard V - Holo (PSA 10 GEM MINT)"
+   },
+   {
+    "venue": "courtyard",
+    "chain": "polygon",
+    "kind": "buyback",
+    "usd": 59,
+    "reference_usd": null,
+    "at": 1795627453,
+    "cert": null,
+    "image": null,
+    "title": null
+   },
+   {
+    "venue": "courtyard",
+    "chain": "polygon",
+    "kind": "sale",
+    "usd": 43.39,
+    "reference_usd": null,
+    "at": 1795600768,
+    "cert": null,
+    "image": "https://nft2-cdn.alchemy.com/matic-mainnet/5d9f82f4275afa0029088bdf5464ef6f_e22c27ec",
+    "title": "2024 Pokémon Simplified Cs5a C-Gallant Galaxy: Charm #004 Charizard V - Holo (PSA 10 GEM MINT)"
+   },
+   {
+    "venue": "courtyard",
+    "chain": "polygon",
+    "kind": "buyback",
+    "usd": 60,
+    "reference_usd": null,
+    "at": 1793721159,
+    "cert": null,
+    "image": "https://nft2-cdn.alchemy.com/matic-mainnet/dc7bfe59f61b069d269223b1ab2a240a_e22c27ec",
+    "title": "2024 Pokémon Simplified Cs5a C-Gallant Galaxy: Charm #004 Charizard V - Holo (PSA 10 GEM MINT)"
+   },
+   {
+    "venue": "courtyard",
+    "chain": "polygon",
+    "kind": "buyback",
+    "usd": 61.25,
+    "reference_usd": null,
+    "at": 1793631123,
+    "cert": null,
+    "image": null,
+    "title": null
+   },
+   {
+    "venue": "courtyard",
+    "chain": "polygon",
+    "kind": "buyback",
+    "usd": 56,
+    "reference_usd": null,
+    "at": 1793631118,
+    "cert": null,
+    "image": "https://nft2-cdn.alchemy.com/matic-mainnet/5629f1c680ab8f38086f9b7cff96be5d_0a6a5567",
+    "title": "2024 Pokémon Simplified Cs5a C-Gallant Galaxy: Charm #004 Charizard V - Holo (PSA 10 GEM MINT)"
+   },
+   {
+    "venue": "courtyard",
+    "chain": "polygon",
+    "kind": "sale",
+    "usd": 52.5,
+    "reference_usd": null,
+    "at": 1793486497,
+    "cert": null,
+    "image": "https://nft2-cdn.alchemy.com/matic-mainnet/9bda62bb504f4dd44bc7c4fbe4eb0970_2b2ea9c6",
+    "title": "2024 Pokémon Simplified Cs5a C-Gallant Galaxy: Charm #004 Charizard V - Holo (PSA 10 GEM MINT)"
+   },
+   {
+    "venue": "courtyard",
+    "chain": "polygon",
+    "kind": "buyback",
+    "usd": 59.22,
+    "reference_usd": null,
+    "at": 1792758050,
+    "cert": null,
+    "image": "https://nft2-cdn.alchemy.com/matic-mainnet/d8a683bbe927a95ecb7af8b3623c7d36_1bcf5316",
+    "title": "2024 Pokémon Simplified Cs5a C-Gallant Galaxy: Charm #004 Charizard V - Holo (PSA 10 GEM MINT)"
+   },
+   {
+    "venue": "courtyard",
+    "chain": "polygon",
+    "kind": "buyback",
+    "usd": 59.22,
+    "reference_usd": null,
+    "at": 1792754457,
+    "cert": null,
+    "image": "https://nft2-cdn.alchemy.com/matic-mainnet/700204d0fa73be10b9e9546509ab26ee_1bcf5316",
+    "title": "2024 Pokémon Simplified Cs5a C-Gallant Galaxy: Charm #004 Charizard V - Holo (PSA 10 GEM MINT)"
+   },
+   {
+    "venue": "courtyard",
+    "chain": "polygon",
+    "kind": "buyback",
+    "usd": 59.22,
+    "reference_usd": null,
+    "at": 1792753365,
+    "cert": null,
+    "image": "https://nft2-cdn.alchemy.com/matic-mainnet/e66cb9b299b5a49559f8481763dd8314_1bcf5316",
+    "title": "2024 Pokémon Simplified Cs5a C-Gallant Galaxy: Charm #004 Charizard V - Holo (PSA 10 GEM MINT)"
+   },
+   {
+    "venue": "courtyard",
+    "chain": "polygon",
+    "kind": "buyback",
+    "usd": 59.22,
+    "reference_usd": null,
+    "at": 1792747226,
+    "cert": null,
+    "image": "https://nft2-cdn.alchemy.com/matic-mainnet/246afb37a9026b35a14edbe89c7b57fb_1bcf5316",
+    "title": "2024 Pokémon Simplified Cs5a C-Gallant Galaxy: Charm #004 Charizard V - Holo (PSA 10 GEM MINT)"
+   },
+   {
+    "venue": "courtyard",
+    "chain": "polygon",
+    "kind": "buyback",
+    "usd": 59.22,
+    "reference_usd": null,
+    "at": 1792741448,
+    "cert": null,
+    "image": "https://nft2-cdn.alchemy.com/matic-mainnet/8ff20709215a50b1c28496e90ec861fa_e22c27ec",
+    "title": "2024 Pokémon Simplified Cs5a C-Gallant Galaxy: Charm #004 Charizard V - Holo (PSA 10 GEM MINT)"
+   },
+   {
+    "venue": "courtyard",
+    "chain": "polygon",
+    "kind": "buyback",
+    "usd": 59.22,
+    "reference_usd": null,
+    "at": 1792738592,
+    "cert": null,
+    "image": "https://nft2-cdn.alchemy.com/matic-mainnet/e6f28263cfdef15333a1190e04826e73_e22c27ec",
+    "title": "2024 Pokémon Simplified Cs5a C-Gallant Galaxy: Charm #004 Charizard V - Holo (PSA 10 GEM MINT)"
+   },
+   {
+    "venue": "courtyard",
+    "chain": "polygon",
+    "kind": "buyback",
+    "usd": 59.22,
+    "reference_usd": null,
+    "at": 1792735487,
+    "cert": null,
+    "image": "https://nft2-cdn.alchemy.com/matic-mainnet/7759d4354f9657d0c2c0a78360465ee0_e22c27ec",
+    "title": "2024 Pokémon Simplified Cs5a C-Gallant Galaxy: Charm #004 Charizard V - Holo (PSA 10 GEM MINT)"
+   },
+   {
+    "venue": "courtyard",
+    "chain": "polygon",
+    "kind": "buyback",
+    "usd": 59.22,
+    "reference_usd": null,
+    "at": 1792733738,
+    "cert": null,
+    "image": "https://nft2-cdn.alchemy.com/matic-mainnet/7d2a5441095fcb1f7e96118cf9e3bd73_e22c27ec",
+    "title": "2024 Pokémon Simplified Cs5a C-Gallant Galaxy: Charm #004 Charizard V - Holo (PSA 10 GEM MINT)"
+   },
+   {
+    "venue": "courtyard",
+    "chain": "polygon",
+    "kind": "buyback",
+    "usd": 59.22,
+    "reference_usd": null,
+    "at": 1792733106,
+    "cert": null,
+    "image": "https://nft2-cdn.alchemy.com/matic-mainnet/9c9d42f31b4fe97e0c17692e82d9e0fb_e22c27ec",
+    "title": "2024 Pokémon Simplified Cs5a C-Gallant Galaxy: Charm #004 Charizard V - Holo (PSA 10 GEM MINT)"
+   },
+   {
+    "venue": "courtyard",
+    "chain": "polygon",
+    "kind": "buyback",
+    "usd": 59.22,
+    "reference_usd": null,
+    "at": 1792732175,
+    "cert": null,
+    "image": "https://nft2-cdn.alchemy.com/matic-mainnet/52c392ce7d88d123fa6e3bda30d96578_e22c27ec",
+    "title": "2024 Pokémon Simplified Cs5a C-Gallant Galaxy: Charm #004 Charizard V - Holo (PSA 10 GEM MINT)"
+   },
+   {
+    "venue": "courtyard",
+    "chain": "polygon",
+    "kind": "buyback",
+    "usd": 59.22,
+    "reference_usd": null,
+    "at": 1792731848,
+    "cert": null,
+    "image": "https://nft2-cdn.alchemy.com/matic-mainnet/e042ec79d357dfdefa953d7879ffcdf5_e22c27ec",
+    "title": "2024 Pokémon Simplified Cs5a C-Gallant Galaxy: Charm #004 Charizard V - Holo (PSA 10 GEM MINT)"
+   },
+   {
+    "venue": "courtyard",
+    "chain": "polygon",
+    "kind": "buyback",
+    "usd": 59.22,
+    "reference_usd": null,
+    "at": 1792713029,
+    "cert": null,
+    "image": "https://nft2-cdn.alchemy.com/matic-mainnet/f82051ee6d82fa0d57177a951864528d_72deeecb",
+    "title": "2024 Pokémon Simplified Cs5a C-Gallant Galaxy: Charm #004 Charizard V - Holo (PSA 10 GEM MINT)"
+   },
+   {
+    "venue": "courtyard",
+    "chain": "polygon",
+    "kind": "buyback",
+    "usd": 59.22,
+    "reference_usd": null,
+    "at": 1792712375,
+    "cert": null,
+    "image": "https://nft2-cdn.alchemy.com/matic-mainnet/2d1c198dbf324b5b4f93d81c36ab0757_72deeecb",
+    "title": "2024 Pokémon Simplified Cs5a C-Gallant Galaxy: Charm #004 Charizard V - Holo (PSA 10 GEM MINT)"
+   },
+   {
+    "venue": "courtyard",
+    "chain": "polygon",
+    "kind": "buyback",
+    "usd": 59.22,
+    "reference_usd": null,
+    "at": 1792685849,
+    "cert": null,
+    "image": "https://nft2-cdn.alchemy.com/matic-mainnet/ce4dbe39d9208b82fd9d997e17babe83_1bcf5316",
+    "title": "2024 Pokémon Simplified Cs5a C-Gallant Galaxy: Charm #004 Charizard V - Holo (PSA 10 GEM MINT)"
+   },
+   {
+    "venue": "courtyard",
+    "chain": "polygon",
+    "kind": "buyback",
+    "usd": 65,
+    "reference_usd": null,
+    "at": 1792677033,
+    "cert": null,
+    "image": "https://nft2-cdn.alchemy.com/matic-mainnet/a9d7941b0a4b5a9c6bd459512dc266f4_72deeecb",
+    "title": "2024 Pokémon Simplified Cs5a C-Gallant Galaxy: Charm #004 Charizard V - Holo (PSA 10 GEM MINT)"
+   },
+   {
+    "venue": "courtyard",
+    "chain": "polygon",
+    "kind": "buyback",
+    "usd": 59.22,
+    "reference_usd": null,
+    "at": 1792673441,
+    "cert": null,
+    "image": "https://nft2-cdn.alchemy.com/matic-mainnet/c667b13a9904ed46702897bbfe56dad5_1bcf5316",
+    "title": "2024 Pokémon Simplified Cs5a C-Gallant Galaxy: Charm #004 Charizard V - Holo (PSA 10 GEM MINT)"
+   },
+   {
+    "venue": "courtyard",
+    "chain": "polygon",
+    "kind": "buyback",
+    "usd": 59.22,
+    "reference_usd": null,
+    "at": 1792673310,
+    "cert": null,
+    "image": "https://nft2-cdn.alchemy.com/matic-mainnet/ff72a6c9111993fc0423b69a5d355bbd_1bcf5316",
+    "title": "2024 Pokémon Simplified Cs5a C-Gallant Galaxy: Charm #004 Charizard V - Holo (PSA 10 GEM MINT)"
+   },
+   {
+    "venue": "courtyard",
+    "chain": "polygon",
+    "kind": "buyback",
+    "usd": 59.22,
+    "reference_usd": null,
+    "at": 1792646968,
+    "cert": null,
+    "image": "https://nft2-cdn.alchemy.com/matic-mainnet/fe8c5db2f6e051d34c763e89b72f5c99_1bcf5316",
+    "title": "2024 Pokémon Simplified Cs5a C-Gallant Galaxy: Charm #004 Charizard V - Holo (PSA 10 GEM MINT)"
+   },
+   {
+    "venue": "courtyard",
+    "chain": "polygon",
+    "kind": "buyback",
+    "usd": 59.22,
+    "reference_usd": null,
+    "at": 1792644998,
+    "cert": null,
+    "image": "https://nft2-cdn.alchemy.com/matic-mainnet/cbb6ade6350bd60f8cff6e8acc192a0a_1bcf5316",
+    "title": "2024 Pokémon Simplified Cs5a C-Gallant Galaxy: Charm #004 Charizard V - Holo (PSA 10 GEM MINT)"
+   },
+   {
+    "venue": "courtyard",
+    "chain": "polygon",
+    "kind": "buyback",
+    "usd": 59.22,
+    "reference_usd": null,
+    "at": 1792642203,
+    "cert": null,
+    "image": "https://nft2-cdn.alchemy.com/matic-mainnet/e92ac098f098eb963885965e3b07346f_1bcf5316",
+    "title": "2024 Pokémon Simplified Cs5a C-Gallant Galaxy: Charm #004 Charizard V - Holo (PSA 10 GEM MINT)"
+   },
+   {
+    "venue": "courtyard",
+    "chain": "polygon",
+    "kind": "buyback",
+    "usd": 59.5,
+    "reference_usd": null,
+    "at": 1792641627,
+    "cert": null,
+    "image": "https://nft2-cdn.alchemy.com/matic-mainnet/2783ee159882d8e41524b64e1d65d9bb_1bcf5316",
+    "title": "2024 Pokémon Simplified Cs5a C-Gallant Galaxy: Charm #004 Charizard V - Holo (PSA 10 GEM MINT)"
+   },
+   {
+    "venue": "courtyard",
+    "chain": "polygon",
+    "kind": "buyback",
+    "usd": 59.22,
+    "reference_usd": null,
+    "at": 1792533218,
+    "cert": null,
+    "image": "https://nft2-cdn.alchemy.com/matic-mainnet/e72c1bdf50029cb8a5153402b4c85ed9_0a6a5567",
+    "title": "2024 Pokémon Simplified Cs5a C-Gallant Galaxy: Charm #004 Charizard V - Holo (PSA 10 GEM MINT)"
+   },
+   {
+    "venue": "courtyard",
+    "chain": "polygon",
+    "kind": "buyback",
+    "usd": 59.5,
+    "reference_usd": null,
+    "at": 1792532817,
+    "cert": null,
+    "image": "https://nft2-cdn.alchemy.com/matic-mainnet/dd9195ce5a37102a8ccf91a73b3dc80d_0a6a5567",
+    "title": "2024 Pokémon Simplified Cs5a C-Gallant Galaxy: Charm #004 Charizard V - Holo (PSA 10 GEM MINT)"
+   },
+   {
+    "venue": "courtyard",
+    "chain": "polygon",
+    "kind": "buyback",
+    "usd": 59.22,
+    "reference_usd": null,
+    "at": 1792419174,
+    "cert": null,
+    "image": "https://nft2-cdn.alchemy.com/matic-mainnet/ef337562b85c30aaf9c1c02f4f358646_e22c27ec",
+    "title": "2024 Pokémon Simplified Cs5a C-Gallant Galaxy: Charm #004 Charizard V - Holo (PSA 10 GEM MINT)"
+   },
+   {
+    "venue": "courtyard",
+    "chain": "polygon",
+    "kind": "buyback",
+    "usd": 59.22,
+    "reference_usd": null,
+    "at": 1792417919,
+    "cert": null,
+    "image": "https://nft2-cdn.alchemy.com/matic-mainnet/dc7a97884a54d7b432f70b92b0dca264_e22c27ec",
+    "title": "2024 Pokémon Simplified Cs5a C-Gallant Galaxy: Charm #004 Charizard V - Holo (PSA 10 GEM MINT)"
+   },
+   {
+    "venue": "courtyard",
+    "chain": "polygon",
+    "kind": "buyback",
+    "usd": 59.22,
+    "reference_usd": null,
+    "at": 1792414853,
+    "cert": null,
+    "image": "https://nft2-cdn.alchemy.com/matic-mainnet/4d906a6fc778fe262a728eb91af94e4e_e22c27ec",
+    "title": "2024 Pokémon Simplified Cs5a C-Gallant Galaxy: Charm #004 Charizard V - Holo (PSA 10 GEM MINT)"
+   },
+   {
+    "venue": "courtyard",
+    "chain": "polygon",
+    "kind": "buyback",
+    "usd": 59.22,
+    "reference_usd": null,
+    "at": 1792414259,
+    "cert": null,
+    "image": "https://nft2-cdn.alchemy.com/matic-mainnet/df9ed49f6b2ea7897d107359f0c8469d_e22c27ec",
+    "title": "2024 Pokémon Simplified Cs5a C-Gallant Galaxy: Charm #004 Charizard V - Holo (PSA 10 GEM MINT)"
+   },
+   {
+    "venue": "courtyard",
+    "chain": "polygon",
+    "kind": "buyback",
+    "usd": 59.22,
+    "reference_usd": null,
+    "at": 1792402127,
+    "cert": null,
+    "image": "https://nft2-cdn.alchemy.com/matic-mainnet/1804d179bc73d728eb3f31067b8f8113_e22c27ec",
+    "title": "2024 Pokémon Simplified Cs5a C-Gallant Galaxy: Charm #004 Charizard V - Holo (PSA 10 GEM MINT)"
+   },
+   {
+    "venue": "courtyard",
+    "chain": "polygon",
+    "kind": "buyback",
+    "usd": 59.22,
+    "reference_usd": null,
+    "at": 1792399923,
+    "cert": null,
+    "image": "https://nft2-cdn.alchemy.com/matic-mainnet/09521cd321198d5f281506b82b488d97_e22c27ec",
+    "title": "2024 Pokémon Simplified Cs5a C-Gallant Galaxy: Charm #004 Charizard V - Holo (PSA 10 GEM MINT)"
+   },
+   {
+    "venue": "courtyard",
+    "chain": "polygon",
+    "kind": "buyback",
+    "usd": 59.5,
+    "reference_usd": null,
+    "at": 1792399062,
+    "cert": null,
+    "image": "https://nft2-cdn.alchemy.com/matic-mainnet/f753e40fa443243c96af5f62bfa395f3_e22c27ec",
+    "title": "2024 Pokémon Simplified Cs5a C-Gallant Galaxy: Charm #004 Charizard V - Holo (PSA 10 GEM MINT)"
+   },
+   {
+    "venue": "courtyard",
+    "chain": "polygon",
+    "kind": "sale",
+    "usd": 57.4,
+    "reference_usd": null,
+    "at": 1792384608,
+    "cert": null,
+    "image": "https://nft2-cdn.alchemy.com/matic-mainnet/f753e40fa443243c96af5f62bfa395f3_e22c27ec",
+    "title": "2024 Pokémon Simplified Cs5a C-Gallant Galaxy: Charm #004 Charizard V - Holo (PSA 10 GEM MINT)"
+   },
+   {
+    "venue": "courtyard",
+    "chain": "polygon",
+    "kind": "buyback",
+    "usd": 59.22,
+    "reference_usd": null,
+    "at": 1792283018,
+    "cert": null,
+    "image": "https://nft2-cdn.alchemy.com/matic-mainnet/24344f67342602929aa4a7e7123877b8_d62a5461",
+    "title": "2024 Pokémon Simplified Cs5a C-Gallant Galaxy: Charm #004 Charizard V - Holo (PSA 10 GEM MINT)"
+   },
+   {
+    "venue": "courtyard",
+    "chain": "polygon",
+    "kind": "buyback",
+    "usd": 59.22,
+    "reference_usd": null,
+    "at": 1792275075,
+    "cert": null,
+    "image": "https://nft2-cdn.alchemy.com/matic-mainnet/8426885165cd4af646ce28e4562dbf59_d62a5461",
+    "title": "2024 Pokémon Simplified Cs5a C-Gallant Galaxy: Charm #004 Charizard V - Holo (PSA 10 GEM MINT)"
+   },
+   {
+    "venue": "courtyard",
+    "chain": "polygon",
+    "kind": "buyback",
+    "usd": 59.22,
+    "reference_usd": null,
+    "at": 1792271520,
+    "cert": null,
+    "image": "https://nft2-cdn.alchemy.com/matic-mainnet/4bca6ff8fd257068512326a24c119e7a_d62a5461",
+    "title": "2024 Pokémon Simplified Cs5a C-Gallant Galaxy: Charm #004 Charizard V - Holo (PSA 10 GEM MINT)"
+   },
+   {
+    "venue": "courtyard",
+    "chain": "polygon",
+    "kind": "buyback",
+    "usd": 59.22,
+    "reference_usd": null,
+    "at": 1792268931,
+    "cert": null,
+    "image": "https://nft2-cdn.alchemy.com/matic-mainnet/2791356cf9dffcd5d6a0c7f8b15f501f_d62a5461",
+    "title": "2024 Pokémon Simplified Cs5a C-Gallant Galaxy: Charm #004 Charizard V - Holo (PSA 10 GEM MINT)"
+   },
+   {
+    "venue": "courtyard",
+    "chain": "polygon",
+    "kind": "buyback",
+    "usd": 59.22,
+    "reference_usd": null,
+    "at": 1792255923,
+    "cert": null,
+    "image": "https://nft2-cdn.alchemy.com/matic-mainnet/7711faa1b0f3c9a5716792509547cf6f_d62a5461",
+    "title": "2024 Pokémon Simplified Cs5a C-Gallant Galaxy: Charm #004 Charizard V - Holo (PSA 10 GEM MINT)"
+   },
+   {
+    "venue": "courtyard",
+    "chain": "polygon",
+    "kind": "buyback",
+    "usd": 59.22,
+    "reference_usd": null,
+    "at": 1792249971,
+    "cert": null,
+    "image": "https://nft2-cdn.alchemy.com/matic-mainnet/781b3a407d908ea63fca0713b268ba08_d62a5461",
+    "title": "2024 Pokémon Simplified Cs5a C-Gallant Galaxy: Charm #004 Charizard V - Holo (PSA 10 GEM MINT)"
+   },
+   {
+    "venue": "courtyard",
+    "chain": "polygon",
+    "kind": "buyback",
+    "usd": 59.22,
+    "reference_usd": null,
+    "at": 1792236756,
+    "cert": null,
+    "image": "https://nft2-cdn.alchemy.com/matic-mainnet/7b0640aad5c53eab669b9044d26b3ea9_d62a5461",
+    "title": "2024 Pokémon Simplified Cs5a C-Gallant Galaxy: Charm #004 Charizard V - Holo (PSA 10 GEM MINT)"
+   },
+   {
+    "venue": "courtyard",
+    "chain": "polygon",
+    "kind": "buyback",
+    "usd": 59.22,
+    "reference_usd": null,
+    "at": 1792217156,
+    "cert": null,
+    "image": "https://nft2-cdn.alchemy.com/matic-mainnet/8dc65e09d6ba6f8634e9767f00a2c6bd_d62a5461",
+    "title": "2024 Pokémon Simplified Cs5a C-Gallant Galaxy: Charm #004 Charizard V - Holo (PSA 10 GEM MINT)"
+   },
+   {
+    "venue": "courtyard",
+    "chain": "polygon",
+    "kind": "buyback",
+    "usd": 59.22,
+    "reference_usd": null,
+    "at": 1792209230,
+    "cert": null,
+    "image": "https://nft2-cdn.alchemy.com/matic-mainnet/d8421e7096c912a9b0ec7e58d712ba08_d62a5461",
+    "title": "2024 Pokémon Simplified Cs5a C-Gallant Galaxy: Charm #004 Charizard V - Holo (PSA 10 GEM MINT)"
+   },
+   {
+    "venue": "courtyard",
+    "chain": "polygon",
+    "kind": "buyback",
+    "usd": 59.22,
+    "reference_usd": null,
+    "at": 1792206486,
+    "cert": null,
+    "image": "https://nft2-cdn.alchemy.com/matic-mainnet/c1cb2151806e68f04b798efea71337f5_d62a5461",
+    "title": "2024 Pokémon Simplified Cs5a C-Gallant Galaxy: Charm #004 Charizard V - Holo (PSA 10 GEM MINT)"
+   },
+   {
+    "venue": "courtyard",
+    "chain": "polygon",
+    "kind": "buyback",
+    "usd": 59.22,
+    "reference_usd": null,
+    "at": 1792196189,
+    "cert": null,
+    "image": "https://nft2-cdn.alchemy.com/matic-mainnet/dcb6bc15af91dd295ba8f3dcd69266b0_d62a5461",
+    "title": "2024 Pokémon Simplified Cs5a C-Gallant Galaxy: Charm #004 Charizard V - Holo (PSA 10 GEM MINT)"
+   },
+   {
+    "venue": "courtyard",
+    "chain": "polygon",
+    "kind": "buyback",
+    "usd": 59.22,
+    "reference_usd": null,
+    "at": 1792194153,
+    "cert": null,
+    "image": "https://nft2-cdn.alchemy.com/matic-mainnet/4835338818ae414afbf8c40781103282_d62a5461",
+    "title": "2024 Pokémon Simplified Cs5a C-Gallant Galaxy: Charm #004 Charizard V - Holo (PSA 10 GEM MINT)"
+   },
+   {
+    "venue": "courtyard",
+    "chain": "polygon",
+    "kind": "buyback",
+    "usd": 59.22,
+    "reference_usd": null,
+    "at": 1792172823,
+    "cert": null,
+    "image": "https://nft2-cdn.alchemy.com/matic-mainnet/abecc28c90ef20e9624d4be143382d01_d62a5461",
+    "title": "2024 Pokémon Simplified Cs5a C-Gallant Galaxy: Charm #004 Charizard V - Holo (PSA 10 GEM MINT)"
+   },
+   {
+    "venue": "courtyard",
+    "chain": "polygon",
+    "kind": "buyback",
+    "usd": 59.5,
+    "reference_usd": null,
+    "at": 1792127748,
+    "cert": null,
+    "image": null,
+    "title": null
+   },
+   {
+    "venue": "courtyard",
+    "chain": "polygon",
+    "kind": "sale",
+    "usd": 57.4,
+    "reference_usd": null,
+    "at": 1792075507,
+    "cert": null,
+    "image": "https://nft2-cdn.alchemy.com/matic-mainnet/a64c6791d3f8a9b10edb5d49e6cdf445_f6e0c5eb",
+    "title": "2024 Pokémon Simplified Cs5a C-Gallant Galaxy: Charm #004 Charizard V - Holo (PSA 10 GEM MINT)"
+   },
+   {
+    "venue": "courtyard",
+    "chain": "polygon",
+    "kind": "buyback",
+    "usd": 59.22,
+    "reference_usd": null,
+    "at": 1792025687,
+    "cert": null,
+    "image": "https://nft2-cdn.alchemy.com/matic-mainnet/2aaaac8fcfc9d8f531a8b88b77520995_c92cb1c8",
+    "title": "2024 Pokémon Simplified Cs5a C-Gallant Galaxy: Charm #004 Charizard V - Holo (PSA 10 GEM MINT)"
+   },
+   {
+    "venue": "courtyard",
+    "chain": "polygon",
+    "kind": "buyback",
+    "usd": 59.22,
+    "reference_usd": null,
+    "at": 1792023538,
+    "cert": null,
+    "image": "https://nft2-cdn.alchemy.com/matic-mainnet/50068c88663b37180c0a154358cd5282_c92cb1c8",
+    "title": "2024 Pokémon Simplified Cs5a C-Gallant Galaxy: Charm #004 Charizard V - Holo (PSA 10 GEM MINT)"
+   },
+   {
+    "venue": "courtyard",
+    "chain": "polygon",
+    "kind": "buyback",
+    "usd": 70,
+    "reference_usd": null,
+    "at": 1792001533,
+    "cert": null,
+    "image": "https://nft2-cdn.alchemy.com/matic-mainnet/2d71d4305cea1bd41e58598310bb5317_c92cb1c8",
+    "title": "2024 Pokémon Simplified Cs5a C-Gallant Galaxy: Charm #004 Charizard V - Holo (PSA 10 GEM MINT)"
+   },
+   {
+    "venue": "courtyard",
+    "chain": "polygon",
+    "kind": "buyback",
+    "usd": 69.5,
+    "reference_usd": null,
+    "at": 1792001532,
+    "cert": null,
+    "image": "https://nft2-cdn.alchemy.com/matic-mainnet/af5176ee333b3a07a1574eeecf81ab08_c7ce359c",
+    "title": "2024 Pokémon Simplified Cs5a C-Gallant Galaxy: Charm #004 Charizard V - Holo (PSA 10 GEM MINT)"
+   }
+  ]
+ },
+ "captured": "2026-12-23 from https://slabbasis.xyz (real responses; subject examples and floor sets trimmed)"
+}

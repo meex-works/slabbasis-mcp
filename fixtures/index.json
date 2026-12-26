@@ -1,0 +1,174 @@
+{
+ "path": "/v1",
+ "status": 200,
+ "headers": {},
+ "body": {
+  "service": "slabbasis",
+  "routes": [
+   "/v1",
+   "/v1/floor",
+   "/v1/register",
+   "/v1/me",
+   "/v1/topup",
+   "/v1/cards",
+   "/v1/subjects",
+   "/v1/subject/:name",
+   "/v1/cert/:cert",
+   "/v1/wallet/:address",
+   "/v1/held/:token",
+   "/v1/graded",
+   "/v1/graded/:id",
+   "/v1/daily",
+   "/v1/observations",
+   "/v1/cross-venue",
+   "/v1/spread/:id",
+   "/v1/opportunities",
+   "/v1/comp/:card_id",
+   "/v1/ebay/sales",
+   "/v1/shop/sales",
+   "/v1/printed",
+   "/v1/sales",
+   "/v1/stats"
+  ],
+  "describes": "Realised prices and cross-venue basis for graded trading cards.",
+  "browse_by": "subject (the character or player) x form (V/VMAX/EX/GX) x set x grade — every set reprints the same cast, so the card key alone is not a browsable axis",
+  "venues": [
+   {
+    "id": "collector_crypt",
+    "chain": "solana",
+    "settles": "USDC"
+   },
+   {
+    "id": "courtyard",
+    "chain": "polygon",
+    "settles": "USDC"
+   },
+   {
+    "id": "phygitals",
+    "chain": "solana",
+    "settles": "USDC"
+   }
+  ],
+  "wallet_reads": {
+   "evm_address": [
+    "courtyard on polygon",
+    "collector_crypt on ethereum",
+    "collector_crypt on base",
+    "collector_crypt on monad",
+    "collector_crypt on robinhood"
+   ],
+   "solana_address": [
+    "collector_crypt on solana"
+   ],
+   "note": "Every holding carries its own chain and venue; `sources` says what each lane returned and which, if any, failed."
+  },
+  "coverage": {
+   "graders": {
+    "indexed": [
+     "PSA",
+     "CGC",
+     "BGS",
+     "SGC",
+     "TAG"
+    ],
+    "note": "A slab graded by anyone outside this list is not indexed, and a lookup for one returns an empty result rather than an error. That is a deliberate exclusion, not an absence of the card: a grader whose price relationship to PSA has not been measured here would distort every figure derived from the set."
+   },
+   "venues": [
+    {
+     "venue": "collector_crypt",
+     "supplies": {
+      "ask": 138431,
+      "sale": 52210
+     },
+     "freshest": 1798028281
+    },
+    {
+     "venue": "courtyard",
+     "supplies": {
+      "ask": 32934,
+      "buyback": 1117909,
+      "sale": 235735
+     },
+     "freshest": 1798068535
+    },
+    {
+     "venue": "phygitals",
+     "supplies": {
+      "sale": 7885
+     },
+     "freshest": 1798015914
+    }
+   ],
+   "freshness": {
+    "venue": "courtyard",
+    "newest_observation": 1798068535,
+    "hours_since": 2.1,
+    "stale": false,
+    "losing_history": false,
+    "note": "Newest observation is 2.1h old, consistent with the scans having run."
+   },
+   "freshness_by_venue": {
+    "collector_crypt": {
+     "newest_observation": 1798028281,
+     "hours_since": 13.3
+    },
+    "courtyard": {
+     "newest_observation": 1798068535,
+     "hours_since": 2.1
+    },
+    "phygitals": {
+     "newest_observation": 1798015914,
+     "hours_since": 16.7
+    }
+   },
+   "basis_computable": true,
+   "realised_sales_on_thinnest_venue": 7885,
+   "note": "A sale-to-sale basis is quoted wherever the same card sold at two venues (/v1/spread: `basis` for Courtyard ÷ Collector Crypt, `bases` for every pair). Coverage is collector_crypt 138431 asks, 52210 sales; courtyard 32934 asks, 1117909 buybacks, 235735 sales; phygitals 7885 sales — with only 7885 realised sales on the thinner side, expect basis to be null for almost every card."
+  },
+  "billing": {
+   "model": "credits",
+   "free_calls_per_month": 250,
+   "credit_usd": 0.001,
+   "call_cost_credits": {
+    "/v1/cards": 1,
+    "/v1/subjects": 1,
+    "/v1/subject": 2,
+    "/v1/opportunities": 3,
+    "/v1/observations": 2,
+    "/v1/cross-venue": 3,
+    "/v1/spread": 2,
+    "/v1/wallet": 3,
+    "/v1/held": 1,
+    "/v1/graded": 1,
+    "/v1/daily": 1,
+    "/v1/sales": 2,
+    "/v1/stats": 1,
+    "/v1/comp": 4,
+    "/v1/ebay": 1,
+    "/v1/shop": 1,
+    "/v1/printed": 0
+   },
+   "free_routes": [
+    "/v1",
+    "/v1/floor",
+    "/v1/printed",
+    "/v1/cert",
+    "/v1/register",
+    "/v1/me",
+    "/v1/topup"
+   ],
+   "topup": {
+    "route": "POST /v1/topup",
+    "body": {
+     "usd": "5.00"
+    },
+    "min_usd": 5,
+    "max_usd": 1000,
+    "pay_with": "USDC, through waybill (waybill.money); the checkout link lists the networks"
+   },
+   "note": "Credits never expire. A key's credits are tied to the key; only a hash of the key is kept, so a lost key can't be recovered."
+  },
+  "caveat": "A basis is not a trade. Moving a card between venues means redeeming, shipping and re-vaulting it — costs this API does not model."
+ },
+ "captured": "2026-12-23 from https://slabbasis.xyz (real responses; subject examples and floor sets trimmed)"
+}

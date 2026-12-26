@@ -1,0 +1,14 @@
+{
+ "path": "/v1/ebay/sales?card_key=2024%7C4%7CPSA%7C10%7Ccharizard-v&limit=3",
+ "status": 200,
+ "headers": {
+  "x-slabbasis-free-remaining": "229"
+ },
+ "body": {
+  "card_key": "2024|4|PSA|10|charizard-v",
+  "count": 0,
+  "sales": [],
+  "means": "Every eBay sold listing a search found for this identity, kept as gathered. Not filtered, not a price."
+ },
+ "captured": "2026-12-23 from https://slabbasis.xyz (real responses; subject examples and floor sets trimmed)"
+}

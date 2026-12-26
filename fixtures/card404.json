@@ -1,0 +1,11 @@
+{
+ "path": "/v1/graded/1999%7C4%7CPSA%7C1%7Cnosuchcard",
+ "status": 404,
+ "headers": {},
+ "body": {
+  "error": "not_found",
+  "id": "1999|4|PSA|1|nosuchcard",
+  "means": "No card with that identity is indexed."
+ },
+ "captured": "2026-12-23 from https://slabbasis.xyz (real responses; subject examples and floor sets trimmed)"
+}

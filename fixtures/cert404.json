@@ -1,0 +1,11 @@
+{
+ "path": "/v1/cert/1",
+ "status": 404,
+ "headers": {},
+ "body": {
+  "error": "not_found",
+  "cert": "1",
+  "means": "We hold no observation of this cert. Certs are only recorded for slabs we have re-read in full, which is a growing subset — an absence here is not evidence the card is unknown to the venues."
+ },
+ "captured": "2026-12-23 from https://slabbasis.xyz (real responses; subject examples and floor sets trimmed)"
+}

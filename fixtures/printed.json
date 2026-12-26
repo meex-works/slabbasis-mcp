@@ -1,0 +1,29 @@
+{
+ "path": "/v1/printed?name=Magmar&number=37&year=2000",
+ "status": 200,
+ "headers": {},
+ "body": {
+  "query": {
+   "name": "Magmar",
+   "card_num": "37",
+   "year": "2000",
+   "language": null,
+   "set_name": null
+  },
+  "printed": {
+   "lang": "EN",
+   "set": "Gym Heroes",
+   "setName": "Gym Heroes",
+   "abbr": "G1",
+   "year": 2000,
+   "number": "037/132",
+   "num": "37",
+   "total": "132",
+   "name": "Blaine's Magmar",
+   "product": 83873
+  },
+  "why": null,
+  "means": "Which printed card this is, from TCGplayer's catalog (tcgcsv.com): its number over its set's total, its set and the name sellers use. Not a price."
+ },
+ "captured": "2026-12-23 from https://slabbasis.xyz (real responses; subject examples and floor sets trimmed)"
+}

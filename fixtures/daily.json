@@ -1,0 +1,202 @@
+{
+ "path": "/v1/daily",
+ "status": 200,
+ "headers": {
+  "x-slabbasis-free-remaining": "228"
+ },
+ "body": {
+  "day": "2026-12-22",
+  "day_start": 1797897600,
+  "day_end": 1797984000,
+  "as_of": 1798048012,
+  "prior_days": 30,
+  "sales": {
+   "n": 168,
+   "usd_total": 11511,
+   "identities": 149,
+   "by_venue": [
+    {
+     "venue": "collector_crypt",
+     "chain": "solana",
+     "n": 146,
+     "usd_total": 9820
+    },
+    {
+     "venue": "courtyard",
+     "chain": "polygon",
+     "n": 12,
+     "usd_total": 510
+    },
+    {
+     "venue": "phygitals",
+     "chain": "solana",
+     "n": 10,
+     "usd_total": 1181
+    }
+   ],
+   "venues_missing": []
+  },
+  "top_sale": {
+   "card": {
+    "id": "2007|15|PSA|8|mew",
+    "name": "Mew-Holo",
+    "year": 2007,
+    "card_num": "15",
+    "set_name": "Pokemon Diamond & Pearl Secret Wonders",
+    "grader": "PSA",
+    "grade": 8,
+    "category": "Pokemon",
+    "image": "https://i2c.seadn.io/solana/5fuvfYR5cyrQKVjpbaomEQuP1Jf7qt95nNpydkjokLDp/6854760676f2ea3daa11783695821e/da6854760676f2ea3daa11783695821e.webp"
+   },
+   "title": "2007 #15 Mew-Holo PSA 8 Diamond & Pearl Secret Wonders",
+   "usd": 1084.18,
+   "venue": "collector_crypt",
+   "chain": "solana",
+   "at": 1797902661,
+   "image": "https://i2c.seadn.io/solana/5fuvfYR5cyrQKVjpbaomEQuP1Jf7qt95nNpydkjokLDp/6854760676f2ea3daa11783695821e/da6854760676f2ea3daa11783695821e.webp",
+   "parallel": null
+  },
+  "rising_star": {
+   "kind": "most_traded",
+   "card": {
+    "id": "2020|9|CGC|10|celebi",
+    "name": "Celebi",
+    "year": 2020,
+    "card_num": "9",
+    "set_name": "Vivid Voltage - English",
+    "grader": "CGC",
+    "grade": 10,
+    "category": "Pokemon",
+    "image": "https://i2c.seadn.io/solana/7aSVCDAeQPuhF9TqNJKSwiwh7TmhtnpcmDH9qiBn8gHD/e72e2a79a744bbd779f41cbbce36aa/8ce72e2a79a744bbd779f41cbbce36aa.webp"
+   },
+   "title": "2020 #009 Celebi CGC 10 Vivid Voltage - English",
+   "parallel": "English",
+   "n": 3,
+   "median_usd": 29.49,
+   "prior_n": 1,
+   "prior_median_usd": 17.247902,
+   "change_pct": 71
+  },
+  "steepest_discount": {
+   "card": {
+    "id": "2023|44|PSA|9|charmander",
+    "name": "Charmander",
+    "year": 2023,
+    "card_num": "44",
+    "set_name": "Pokemon Svp EN-SV Black Star Promo",
+    "grader": "PSA",
+    "grade": 9,
+    "category": "Pokemon",
+    "image": "https://i2c.seadn.io/solana/5cNvCFT816LdZTkNMrNatNiNKaiKQtvDQGdgBGG35VN2/eba7b9c92d30bffba34040783cc3a5/a1eba7b9c92d30bffba34040783cc3a5.jpeg"
+   },
+   "title": "2023 #044 Charmander PSA 9 Svp EN-SV Black Star Promo Pokemon",
+   "parallel": null,
+   "usd": 68.02,
+   "venue": "collector_crypt",
+   "chain": "solana",
+   "at": 1797951591,
+   "prior_median_usd": 146.172,
+   "prior_n": 4,
+   "discount_pct": 53
+  },
+  "most_traded": [
+   {
+    "card": {
+     "id": "2020|9|CGC|10|celebi",
+     "name": "Celebi",
+     "year": 2020,
+     "card_num": "9",
+     "set_name": "Vivid Voltage - English",
+     "grader": "CGC",
+     "grade": 10,
+     "category": "Pokemon",
+     "image": "https://i2c.seadn.io/solana/7aSVCDAeQPuhF9TqNJKSwiwh7TmhtnpcmDH9qiBn8gHD/e72e2a79a744bbd779f41cbbce36aa/8ce72e2a79a744bbd779f41cbbce36aa.webp"
+    },
+    "title": "2020 #009 Celebi CGC 10 Vivid Voltage - English",
+    "parallel": "English",
+    "n": 3,
+    "median_usd": 29.49,
+    "prior_median_usd": 17.247902,
+    "change_pct": 71
+   },
+   {
+    "card": {
+     "id": "2025|3|PSA|10|sanji",
+     "name": "Sanji",
+     "year": 2025,
+     "card_num": "3",
+     "set_name": "One Piece OP10-Royal Blood",
+     "grader": "PSA",
+     "grade": 10,
+     "category": "One Piece",
+     "image": "https://i2c.seadn.io/solana/GDm99iJ3EC23rQJDoGheiD789EVxHzitrDB3VC9X5rga/07ab5e9dfd107d8fb86bd2819de589/e407ab5e9dfd107d8fb86bd2819de589.jpeg"
+    },
+    "title": "2025 #003 Sanji PSA 10 One Piece OP10-Royal Blood",
+    "parallel": null,
+    "n": 3,
+    "median_usd": 149.03,
+    "prior_median_usd": null,
+    "change_pct": null
+   },
+   {
+    "card": {
+     "id": "2019|SV1|PSA|10|scyther",
+     "name": "Scyther-Holo",
+     "year": 2019,
+     "card_num": "SV1",
+     "set_name": "Pokemon Sun & Moon Hidden Fates",
+     "grader": "PSA",
+     "grade": 10,
+     "category": "Pokemon",
+     "image": "https://i2c.seadn.io/solana/28ys4yZzNCkq7kkJ6DtNYBeywc8m7phEXU2nJasYQBpn/7f4ded6eaeefd182e26e1bd2c3735e/ab7f4ded6eaeefd182e26e1bd2c3735e.jpeg"
+    },
+    "title": "2019 #SV1 Scyther-Holo PSA 10 Sun & Moon Hidden Fates Pokemon",
+    "parallel": null,
+    "n": 2,
+    "median_usd": 87.035,
+    "prior_median_usd": null,
+    "change_pct": null
+   },
+   {
+    "card": {
+     "id": "2020|19|CGC|10|charizard-v",
+     "name": "Charizard V",
+     "year": 2020,
+     "card_num": "19",
+     "set_name": "Darkness Ablaze - English",
+     "grader": "CGC",
+     "grade": 10,
+     "category": "Pokemon",
+     "image": "https://nft2-cdn.alchemy.com/matic-mainnet/42524bd36391d0f4cb1984562192424f_a231fe7d"
+    },
+    "title": "2020 #019 Charizard V CGC 10 Sword & Shield Darkness Ablaze Pokemon",
+    "parallel": null,
+    "n": 2,
+    "median_usd": 32.905,
+    "prior_median_usd": null,
+    "change_pct": null
+   },
+   {
+    "card": {
+     "id": "2023|177|CGC|9.5|machoke",
+     "name": "Machoke",
+     "year": 2023,
+     "card_num": "177",
+     "set_name": "Pokmon Card 151 - sv2a - Japanese",
+     "grader": "CGC",
+     "grade": 9.5,
+     "category": "Pokemon",
+     "image": "https://i2c.seadn.io/solana/1q5JkqaUshXXyExTxwRF5SbKyMJe2otLaCq3BMYbZmP/7880f5d3c57860217b4a94eff4f618/f67880f5d3c57860217b4a94eff4f618.webp"
+    },
+    "title": "2023 #177 Machoke CGC 9.5 Pokemon Card 151 - sv2a - Japanese",
+    "parallel": "Japanese",
+    "n": 2,
+    "median_usd": 11.9,
+    "prior_median_usd": 11.719999999999999,
+    "change_pct": 2
+   }
+  ],
+  "means": "Realised sales on the vaults for the latest complete UTC day. Asks are not counted. Every comparison is within one card at one grade under one venue title (the parallel), and the prior median is over the preceding thirty days of those."
+ },
+ "captured": "2026-12-23 from https://slabbasis.xyz (real responses; subject examples and floor sets trimmed)"
+}

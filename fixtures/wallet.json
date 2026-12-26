@@ -1,0 +1,83 @@
+{
+ "path": "/v1/wallet/0x000000000000000000000000000000000000dEaD",
+ "status": 200,
+ "headers": {},
+ "body": {
+  "partial": false,
+  "chain": "polygon",
+  "venue": "courtyard",
+  "sources": [
+   {
+    "venue": "courtyard",
+    "chain": "polygon",
+    "holdings": 0,
+    "truncated": false,
+    "unresolved": 0,
+    "reason": null,
+    "via": "rpc",
+    "error": null
+   },
+   {
+    "venue": "collector_crypt",
+    "chain": "ethereum",
+    "holdings": 0,
+    "truncated": false,
+    "unresolved": 0,
+    "reason": null,
+    "via": "rpc",
+    "error": null
+   },
+   {
+    "venue": "collector_crypt",
+    "chain": "base",
+    "holdings": 0,
+    "truncated": false,
+    "unresolved": 0,
+    "reason": null,
+    "via": "rpc",
+    "error": null
+   },
+   {
+    "venue": "collector_crypt",
+    "chain": "monad",
+    "holdings": 0,
+    "truncated": false,
+    "unresolved": 0,
+    "reason": null,
+    "via": "rpc",
+    "error": null
+   },
+   {
+    "venue": "collector_crypt",
+    "chain": "robinhood",
+    "holdings": 0,
+    "truncated": false,
+    "unresolved": 0,
+    "reason": null,
+    "via": "rpc",
+    "error": null
+   }
+  ],
+  "address": "0x000000000000000000000000000000000000dEaD",
+  "checked_at": 1798077049,
+  "truncated": false,
+  "indexer_count": 0,
+  "holdings": [],
+  "counts": {
+   "total": 0,
+   "slabs": 0,
+   "raw": 0,
+   "sealed": 0,
+   "unresolved": 0,
+   "listed": 0,
+   "with_sale": 0,
+   "unknown": 0
+  },
+  "totals": {
+   "asked_usd": null,
+   "paid_usd": null,
+   "means": "Asked is the sum of current asks on the tokens that are listed; Paid is the sum of each token's last sale. Neither is what the wallet is worth."
+  }
+ },
+ "captured": "2026-12-23 from https://slabbasis.xyz (real responses; subject examples and floor sets trimmed)"
+}
