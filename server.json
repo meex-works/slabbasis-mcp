@@ -4,12 +4,12 @@
   "title": "slabbasis",
   "description": "Graded trading card sales, asks and buybacks on Collector Crypt, Courtyard and Phygitals",
   "websiteUrl": "https://slabbasis.xyz/docs/ai",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "packages": [
     {
       "registryType": "npm",
       "identifier": "slabbasis-mcp",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "transport": {
         "type": "stdio"
       },
